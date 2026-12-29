@@ -1,0 +1,19 @@
+# Godot 导入缓存、本地导出与签名配置
+.godot/
+.import/
+export_credentials.cfg
+/export/
+/build/
+*.pck
+*.tmp
+
+# 本机编辑器、个人配置和系统文件
+/引擎/
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+.env
+.env.*

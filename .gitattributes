@@ -1,0 +1,13 @@
+* text=auto
+*.gd text eol=lf
+*.gdshader text eol=lf
+*.tscn text eol=lf
+*.godot text eol=lf
+*.uid text eol=lf
+*.import text eol=lf
+*.command text eol=lf
+*.png binary
+*.gif binary
+*.wav binary
+*.mp4 binary
+*.aseprite binary
